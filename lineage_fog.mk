@@ -17,7 +17,9 @@ $(call inherit-product, device/xiaomi/fog/device.mk)
 
 MISTOS_MAINTAINER="teleg3_7"
 # Gms 
-WITH_GMS := false
+WITH_GMS := true
+TARGET_USES_PICO_GAPPS := true
+
 # Ship Pixel Launcher
 TARGET_DEFAULT_PIXEL_LAUNCHER := false
 # disable/enable blur support, default is false
