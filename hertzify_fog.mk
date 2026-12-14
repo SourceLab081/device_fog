@@ -17,7 +17,7 @@ $(call inherit-product, device/xiaomi/fog/device.mk)
 
 HERTZIFY_MAINTAINER="teleg3_7"
 # Gms 
-WITH_GMS := false
+WITH_GMS := true
 # Ship Pixel Launcher
 TARGET_DEFAULT_PIXEL_LAUNCHER := false
 TARGET_ENABLE_BLUR := true
