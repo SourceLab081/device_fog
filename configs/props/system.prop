@@ -1,12 +1,12 @@
-# These must be set in the mistos rom
-ro.mist.display=720 x 1650, 60 hz
-ro.mist.battery=5000mah
-ro.mist.soc=Snapdragon® 680
-ro.mist.camera=50MP + 2MP
-ro.mist.front=5MP
-ro.mist.platform=SM6225-KH
-ro.mist.screen=6.7' IPS LCD
-ro.mist.device.name=Redmi 10C 
+# These must be set in the lightningos rom
+ro.lightning.display=720 x 1650, 60 hz
+ro.lightning.battery=5000mah or more
+ro.lightning.soc=Snapdragon® 680
+ro.lightning.camera=50MP + 2MP
+ro.lightning.front=5MP
+ro.lightning.platform=SM6225-KH
+ro.lightning.screen=6.7' IPS LCD
+ro.lightning.device.name=Redmi 10C 
 
 # Bluetooth
 persist.bluetooth.disableabsvol=true
