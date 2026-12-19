@@ -16,7 +16,8 @@ TARGET_BOOT_ANIMATION_RES := 720
 $(call inherit-product, device/xiaomi/fog/device.mk)
 
 TARGET_SUPPORTS_OMX_SERVICE := false
-
+LUMINE_BUILD_TYPE := UNOFFICIAL
+LUMINE_MAINTAINER := LinAndr
 # disable/enable blur support, default is false
 TARGET_ENABLE_BLUR := true
 TARGET_FACE_UNLOCK_SUPPORTED := true
