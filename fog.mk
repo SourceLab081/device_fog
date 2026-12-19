@@ -20,7 +20,7 @@ TARGET_SUPPORTS_OMX_SERVICE := false
 # disable/enable blur support, default is false
 TARGET_ENABLE_BLUR := true
 TARGET_FACE_UNLOCK_SUPPORTED := true
-TARGET_SUPPORTS_QUICK_TAP := true
+TARGET_SUPPORTS_QUICK_TAP := false
 
 PRODUCT_NAME := fog
 PRODUCT_DEVICE := fog
