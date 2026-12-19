@@ -17,7 +17,9 @@ $(call inherit-product, device/xiaomi/fog/device.mk)
 
 LIGHTNINGOS_MAINTAINER="teleg3_7"
 # Gms 
-WITH_GMS := false
+#WITH_GMS := false
+WITH_GMS := true
+TARGET_USES_MINI_GAPPS := true
 # TARGET_USES_PICO_GAPPS := true
 
 # Ship Pixel Launcher
